@@ -1,0 +1,119 @@
+- Diese kurze Anleitung erklärt dir interaktiv, wie du TreeNote bedienst
+- Selektiere  mit 'Pfeiltaste unten' den nächste Eintrag
+- Klappe mit 'Pfeiltaste rechts' einen Eintrag aus
+	- Selektiere diesen Eintrag 
+		Mit 'Pfeiltaste links' klappst du einen Eintrag ein 
+		Falls das nicht geht, wird stattdessen der Mutter-Eintrag selektiert
+- Mehr Anleitung
+	- Klappe mit 'Shift+Pfeiltaste rechts' alle Kinder aus 
+		- Kind 
+			- Kind vom Kind 
+	- Drücke 'Tabulator' (die Taste links neben 'Q'), um den Text eines Eintrags zu bearbeiten 
+		'Enter' schließt das Bearbeiten ab  
+	- Wenn du beim Editieren 'Shift+Enter' drückst, wird der Eintrag mehrzeilig 
+	- Jede Änderung wird sofort gespeichert. Wenn du das Programm beendest und wieder startest bist du dort, wo du aufgehört hast.
+	- Erstelle mit 'Enter' einen neuen Eintrag 
+	- Einträge strukturieren 
+		- Erstelle mit 'Shift+Enter' ein Kind 
+		- Bewege den selektierten Eintrag mit den Tasten 'W' und 'S' nach oben und unten
+		- Mit 'D' kannst du die selektierten Einträge einrücken, also zum Kind des Eintrags darüber machen 
+		- Mit 'A' kannst du selektierte Einträge ausrücken 
+		- Mit 'W', 'A', 'S' und 'D' lassen sich Einträge also in alle vier Richtungen verschieben 
+	- Allgemein 
+		- Fokussiere das Suchfeld mit 'Strg+F' 
+			Tippe darin. Der Baum wird gefiltert.
+			Fokussiere wieder den Baum mit 'Pfeiltaste unten'.
+			Leere das Suchfeld mit 'Esc'.
+		- Die Suche nach "Regen" findet "starker Regen" aber nicht "Regenwald". Die Suche nach "*Regen*" findet "Regenwald".
+		- Mache Änderungen mit 'Strg+Z' rückgängig
+		- Selektiere diesen Eintrag und drücke 'L', um die enthaltene URL im Webbroswer zu öffnen
+			https://www.youtube.com/watch?v=zNOiNSw5jMY 
+		- Selektiere diesen Eintrag und drücke 'L',  um den enthaltenen Text zu googeln 
+	- Farben 
+		- Färbe einen Eintrag, indem du z.B. 'R' drückst 
+		- Alle verfügbaren Farben findest du oben in der Menüzeile unter 'Eintrag bearbeiten' -> 'Selektierte Einträge färben' 
+	- Erweitere nun diesen Baum um deine eigenen Notizen und Aufgaben!
+	- Fortgeschrittene Funktionen
+		- Mehrere Einträge kannst du so selektieren:
+			- Shift+Pfeiltaste unten
+			- Strg+Klick auf anderen Eintrag
+			- Shift+Klick auf anderen Eintrag erzeugt eine zusammenhängende Auswahl
+			- Wenn Einträge z.B. mit 'W' bewegest oder mit 'G' färbst, tust du dies immer für die gesamte Selektion
+		- Kopieren und Einfügen 
+			- Mit 'Strg+C' wird der Text selektierter Einträge kopiert
+			- Wenn du den Baum hier drunter vollständig ausklappst, alle Einträge selektierst, dann mit 'Strg+C' kopierst und in einem Texteditor einfügst...
+				- 1
+					- 1.1
+					- 1.2
+						- 1.2.1
+			- ...dann wird er so eingefügt, dass die Baumstruktur erhalten bleibt:
+				- - 1
+						- 1.1
+						- 1.2
+							- 1.2.1
+			- Wenn du eine solche baumartige Stichpunkt-Liste in einem Texteditor kopierst und hier einfügst, werden daraus wieder viele baumartige Einträge
+			- Mit "Strg+X" schneidest du aus
+		- Aufgaben
+			- Normalerweise ist jeder Eintrag eine Notiz. Drücke die Leertaste, um den Typ des Eintrags auf 'Aufgabe' zu setzen. Es erscheint ein Kasten davor. 
+			- Drücke die Leertaste erneut, um die Aufgabe abzuhaken
+			- Drückst du sie ein drittes mal, ist der Eintrag wieder eine Notiz
+		- Filter 
+			- Blende die Seitenleisten mit dem blauen Button oben rechts ein und aus 
+			- Klicke in der rechten Seitenleiste auf das die Überschrift "Filter", um sie aufzuklappen
+			- Wähle z.B. im "Farbe" Dropdown-Menü "grün" aus. Dadurch wird ein Text in die Suchleiste eingefügt, welcher alle Einträge filtert.
+			- Wer mit der Tastatur schneller ist, kann auch direkt "color=green" oder "c=g" in die Suchleiste eintippen 
+			- Wörter, die mit einem Doppelpunkt beginnen werden grün markiert und rechts unter "Tags" aufgelistet. Zum Beispiel :Markierung 
+				Klicke in der Tag-Liste auf einen Tag, um danach zu filtern 
+		- Einträge öffnen
+			- Selektiere diesen Eintrag. 
+				Drücke "Strg + Pfeiltaste unten", um ihn zu öffnen und nur noch dessen Kinder anzuzeigen
+				- Unter der Menüleiste ist eine Pfadleiste. Sie zeigt an, welcher Eintrag gerade als Wurzel geöffnet ist, ähnlich wie der Windows Explorer oder der Finder von Mac OS X.
+				- Mit "Strg + Pfeiltaste oben" öffnest du den Mutter-Eintrag des gerade geöffneten Eintrags
+				- Klicke auf "/" in der Pfadleiste, um wieder die Wurzel des Baums zu öffnen und so alle Einträge sichtbar zu haben
+				- Du kannst auch "Esc" drücken, um die Wurzel des Baums zu öffnen
+			- In der linken Seitenleiste 'Quick tree' ist der gesamte Baum zu sehen. 
+				Klickst du dort auf einen Eintrag, so wird er im Hauptfenster geöffnet. 
+			- Die Tag-Sidebar zeigt nur Tags von Einträgen an, die Kinder des gerade als Wurzel geöffneten Eintrags sind
+		- Tags 
+			- Du kannst Tags umbenennen, indem du auf sie rechtsklickst.
+			- Ordne Tags hierarchisch an, indem du sie hintereinander reihst, z.B. :People:Mum und :People:Jonas
+		- Falls du kein Selbstmanagement machst, kannst du mit "Shift+C" die unnötigen Spalten ausblenden. Dadurch ist der Baum breiter, was bei langen Einträgen schöner ist.
+		- Funktionen für Selbstmanagement, z.B. nach Getting Things Done
+			- Drücke zweimal 'Tabulator', um das Startdatum eines Eintrags zu ändern 
+				- Mit den Pfeiltasten kannst du den Tag auswählen 
+				- Oder tippe z.B. '125' für den 12.05. 
+				- Mit 'Entf' löschst du das Startdatum 
+				- Du kannst das Startdatum auch per Tastenkombination setzen, z.B. mit "1w" für "in einer Woche"
+			- Erinnerungen
+				- Der Filter "Datum bis: 1d" zeigt alle Einträge, dessen Startdatum höchstens morgen ist. Diesen Filter habe ich als Lesezeichen gespeichert und rufe ihn täglich auf.
+			- Filter für Verfügbare Aufgaben
+				- Neben der Projekt-Liste habe ich einen Eintrag "Aufgaben". Unter ihm ist eine lange Liste von Aufgaben, teilweise mit Startdatum und teilweise mit Markierung.
+				- Um nur die verfügbaren Aufgaben angezeigt zu bekommen habe ich ein Lesezeichen erstellt, welches die beiden Filter "Blende Zeilen mit einer Markierung aus" und "Blende Zeilen mit einem Startdatum aus" hat. Zusätzlich will ich nicht den ganzen Baum filtern, sondern direkt den Eintrag "Aufgaben" öffnen. Deshalb habe ich beim Erstellen des Lesezeichens einen Haken bei "Aktuelle Wurzel speichern" gesetzt.
+			- Setze die geschätzte Dauer eines Eintrags mit Tastenkombinationen wie "6" und dann "0" für 60 Minuten. Welche Kombinationen es gibt siehst du im Menü "Eintrag bearbeiten".
+			- Sich wiederholende Aufgaben
+				- Bearbeite eine Aufgabe, sodass sie den Text "repeat=1w" enthält und ein Startdatum hat
+				- Wenn du eine solche Aufgabe abhakst, wird stattdessen ihr Startdatum um eine Woche verlängert
+				- Du kannst z.B. auch repeat=1d  oder repeat=2w oder repeat=3m oder repeat=1y für Tag, Woche, Monat und Jahr schreiben
+			- Sortiere die Ergebnisse einer Filterung, indem du auf die Spaltentitel "Dauer" oder "Startdatum" klickst.
+			- Projekte
+				- Drücke "P" (siehe Menü "Eintrag bearbeiten")
+				- Nicht verfügbare Aufgaben in einem sequentiellen Projekt sind grau und werden bei Filterung nicht als Aufgabe gefunden, da erst die Aufgaben davor erledigt werden müssen
+				- Auch Aufgaben von pausierten Projekten werden bei Filterung nicht gefunden
+				- Aufgaben in parallelen Projekten können parallel erledigt werden.
+			- Lesezeichen
+				- Klicke während einer Suche / Filterung auf den gelben Stern, um sie als Lesezeichen zu speichern
+				- Klicke auf ein gespeichertes Lesezeichen, um dessen Suchtext in die Suchleiste einzufügen
+		- Mit der Taste "F" kannst du den selektierten Eintrag unter einen beliebigen anderen Eintrag des Baums verschieben
+		- Du kannst du den gerade sichtbaren Teil des Baums mit 'Strg+P' ausdrucken
+		- Interne Links
+			- Wenn du beim Editieren eines Eintrags ein # tippst und dann einen Buchstaben, werden alle Einträge vorgeschlagen, die mit diesem Buchstaben beginnen. Enter fügt einen Vorschlag ein, sodass ein interner Link ensteht, z.B. so: #Interne Links# 
+			- Durch Drücken der Taste "L" wird der interne Link als Wurzel geöffnet.
+		- Dateien
+			- Kopiere eine Datei aus dem Datei Manager und füge sie in Treenote ein
+			- Mit der Taste "L" öffnest du nicht nur URLs, sondern auch diese Datei
+			- Mit der Taste "E" öffnest du den Ordner der Datei
+		- Backups
+			- TreeNote kann automatisch z.B. alle 30 Minuten ein Backup des Baums machen. Falls du unbemerkt etwas löschst und das erst Tage später bemerkst, kannst du über "Datei -> Importieren" ein Backup öffnen.
+			- Um automatische Backups zu aktivieren, musst du unter "Datei -> Einstellungen" ein Backup-Ordner wählen und ein Backup-Intervall einstellen. Es ist empfehlenswert den Backup-Ordner auf einer HDD und nicht auf einer SSD Festplatte zu wählen, denn SSD Festplatten verschleißen durch übermäßigen Schreiboperationen.
+		- Unter "Datei -> Einstellungen" kannst du den Style / die Hintergrundfarbe von TreeNote von dunkel auf hell umstellen.
+		- Erkunde die Menüleiste für weitere Funktionen. Unter "Ansicht" kannst du z.B. die Schriftgröße vergrößern.
